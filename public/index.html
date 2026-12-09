@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Suncrest Ridge Farm guest waiver</title>
+<meta name="description" content="Sign the Suncrest Ridge Farm guest waiver before your visit to our farm in Goshen, New York.">
+<meta name="theme-color" content="#24402b">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<a class="skip" href="#form">Skip to the form</a>
+
+<header class="hero">
+  <svg class="hero-art" viewBox="0 0 1200 320" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+    <defs>
+      <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="#1c3322"/><stop offset=".75" stop-color="#2f5236"/><stop offset="1" stop-color="#d98a3d"/>
+      </linearGradient>
+    </defs>
+    <rect width="1200" height="320" fill="url(#sky)"/>
+    <circle cx="860" cy="250" r="90" fill="#f2a541" opacity=".95"/>
+    <circle cx="860" cy="250" r="130" fill="#f2a541" opacity=".15"/>
+    <path d="M0 250 C160 190 300 215 430 235 S700 180 860 210 S1100 200 1200 225 V320 H0Z" fill="#3c6241"/>
+    <path d="M0 280 C200 245 380 270 560 262 S900 238 1200 268 V320 H0Z" fill="#2a4a30"/>
+    <path d="M0 305 C260 292 520 300 760 296 S1050 290 1200 300 V320 H0Z" fill="#1d3523"/>
+    <g fill="#1d3523">
+      <rect x="140" y="236" width="44" height="34"/><path d="M134 238 L162 214 L190 238Z"/>
+      <rect x="196" y="222" width="10" height="48"/><path d="M193 224 a8 8 0 0 1 16 0Z"/>
+    </g>
+  </svg>
+  <div class="hero-inner">
+    <p class="eyebrow">Goshen, New York</p>
+    <h1>Suncrest Ridge Farm</h1>
+    <p class="lede">Guest waiver. Every adult fills out their own. It takes about five minutes.</p>
+  </div>
+</header>
+
+<nav class="steps" aria-label="Waiver steps">
+  <ol>
+    <li><a href="#s-details" data-step="s-details"><span>1</span>Your details</a></li>
+    <li><a href="#s-read" data-step="s-read"><span>2</span>Read</a></li>
+    <li><a href="#s-children" data-step="s-children"><span>3</span>Children</a></li>
+    <li><a href="#s-sign" data-step="s-sign"><span>4</span>Sign</a></li>
+  </ol>
+  <div class="steps-bar"><div id="progress"></div></div>
+</nav>
+
+<main id="form-wrap">
+<form id="form" novalidate>
+
+  <section class="card" id="s-details" aria-labelledby="h-details">
+    <h2 id="h-details"><span class="num">1</span>Your details</h2>
+    <p class="muted">Every adult fills out their own form. If you're bringing children, you'll add them in step 3.</p>
+    <div class="grid">
+      <div class="field span-2">
+        <label for="name">Full legal name</label>
+        <input id="name" name="name" required autocomplete="name">
+        <p class="error" data-for="name"></p>
+      </div>
+      <div class="field">
+        <label for="dob">Date of birth</label>
+        <input id="dob" name="dob" type="date" required autocomplete="bday">
+        <p class="error" data-for="dob"></p>
+      </div>
+      <div class="field">
+        <label for="phone">Phone</label>
+        <input id="phone" name="phone" type="tel" required autocomplete="tel" inputmode="tel">
+        <p class="error" data-for="phone"></p>
+      </div>
+      <div class="field span-2">
+        <label for="email">Email <span class="opt">optional</span></label>
+        <input id="email" name="email" type="email" autocomplete="email" inputmode="email">
+        <p class="error" data-for="email"></p>
+      </div>
+      <div class="field span-2">
+        <label for="emergency">Emergency contact name and phone</label>
+        <input id="emergency" name="emergency" required placeholder="e.g. Jamie Rivera, 845-555-0142">
+        <p class="error" data-for="emergency"></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="card legal" id="s-read" aria-labelledby="h-read">
+    <h2 id="h-read"><span class="num">2</span>Read the waiver</h2>
+    <div class="notice" role="note" id="notice"></div>
+
+    <h3>Farm rules</h3>
+    <ul class="rules" id="rules"></ul>
+
+    <h3>Release of liability and assumption of risk</h3>
+    <ol class="release" id="release"></ol>
+  </section>
+
+  <section class="card" id="s-children" aria-labelledby="h-children">
+    <h2 id="h-children"><span class="num">3</span>Children with you</h2>
+    <p class="muted">Add each child under 18 who is with you. Skip this step if none.</p>
+    <div id="children" class="children"></div>
+    <button type="button" class="btn ghost" id="add-child">
+      <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 4v12M4 10h12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      Add a child
+    </button>
+    <p class="consent" id="child-consent"></p>
+  </section>
+
+  <section class="card" id="s-sign" aria-labelledby="h-sign">
+    <h2 id="h-sign"><span class="num">4</span>Sign</h2>
+
+    <label class="check">
+      <input type="checkbox" name="agree" id="agree" required>
+      <span id="agree-text"></span>
+    </label>
+    <p class="error" data-for="agree"></p>
+
+    <label class="check">
+      <input type="checkbox" name="esign" id="esign" required>
+      <span id="esign-text"></span>
+    </label>
+    <p class="error" data-for="esign"></p>
+
+    <div class="sig">
+      <div class="sig-head">
+        <span id="sig-label">Sign with your finger or mouse</span>
+        <button type="button" class="link" id="clear">Clear</button>
+      </div>
+      <div class="sig-box">
+        <canvas id="pad" aria-labelledby="sig-label" role="img"></canvas>
+        <div class="sig-line" aria-hidden="true"><span>✕</span></div>
+        <p class="sig-hint" id="sig-hint" aria-hidden="true">Sign here</p>
+      </div>
+      <p class="error" data-for="signature"></p>
+    </div>
+
+    <button type="submit" class="btn primary" id="submit">
+      <span class="label">Sign waiver</span>
+    </button>
+    <p class="status" id="status" role="status" aria-live="polite"></p>
+    <p class="privacy" id="privacy"></p>
+  </section>
+</form>
+</main>
+
+<section id="done" class="done" hidden tabindex="-1" aria-labelledby="h-done"></section>
+
+<footer class="foot">
+  <p>Suncrest Ridge Farm LLC · Goshen, New York</p>
+</footer>
+
+<script type="module" src="/app.js"></script>
+</body>
+</html>

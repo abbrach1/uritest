@@ -1,0 +1,15 @@
+{
+  "indexes": [],
+  "fieldOverrides": [
+    {
+      "collectionGroup": "waivers",
+      "fieldPath": "signature",
+      "indexes": []
+    },
+    {
+      "collectionGroup": "waivers",
+      "fieldPath": "waiverText",
+      "indexes": []
+    }
+  ]
+}
